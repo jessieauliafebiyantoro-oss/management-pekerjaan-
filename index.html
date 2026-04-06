@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard - TimeFlow</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo-section">
+            <strong>TimeFlow</strong>
+            <div class="avatar-group">
+                <div class="avatar-mini" id="user-initial">?</div>
+            </div>
+        </div>
+        <nav class="nav-links">
+            <a href="index.html">Dashboard</a>
+            <a href="team.html">Team</a>
+            <a href="projects.html">Projects</a>
+            <a href="profil.html">Profil</a>
+        </nav>
+        <div class="controls">
+            <span id="timer-display">Durasi: 00:00:00</span>
+            <button id="btn-timer">Mulai Kerja</button>
+            <button id="btn-reset">Ulang</button>
+        </div>
+    </header>
+    <main>
+        <div class="card hero-card">
+            <p id="greeting">SELAMAT DATANG</p>
+            <p id="tanggal-hari-ini"></p>
+            <h1 id="jam-sekarang">00:00:00</h1>
+            <p id="quote">"Semangat kerjanya!"</p>
+        </div>
+
+        <div class="card stats-container">
+            <div class="stat-box">
+                <h4>Total Tugas</h4>
+                <h2 id="stat-tugas">0</h2>
+            </div>
+            <div class="stat-box divider">
+                <h4>Badge</h4>
+                <h2 id="stat-badge">0</h2>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Progres Harian</h3>
+            <div class="progress-container">
+                <div id="p-bar" class="progress-bar"></div>
+            </div>
+            <p id="p-text">0% dari target</p>
+        </div>
+        <div class="card">
+            <h3>Pencapaian</h3>
+            <div id="badge-list"></div>
+        </div>
+    </main>
+    <script src="js/script.js"></script>
+</body>
+</html>

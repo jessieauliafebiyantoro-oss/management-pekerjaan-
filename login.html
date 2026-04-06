@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login - TimeFlow</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body style="background:#224384">
+    <div class="login-box" id="box-login">
+        <h2>Login</h2>
+        <input id="l-nama" placeholder="Nama">
+        <input type="password" id="l-pass" placeholder="Password">
+        <button onclick="prosesLogin()" style="background:#144aad; color:white; width:100%">Masuk</button>
+        <p onclick="tukarForm('box-regis')" style="cursor:pointer; font-size:0.9rem; margin-top:15px">Belum punya akun? Daftar</p>
+    </div>
+
+    <div class="login-box" id="box-regis" style="display:none">
+        <h2>Register</h2>
+        <input id="r-nama" placeholder="Nama Lengkap">
+        <input id="r-email" placeholder="Alamat Email">
+        <input type="password" id="r-pass" placeholder="Password">
+        <select id="r-bagian">
+            <option>Frontend Developer</option>
+            <option>Backend Developer</option>
+            <option>UI/UX Designer</option>
+        </select>
+        <button onclick="prosesRegis()" style="background:#183f67; color:white; width:100%">Daftar Sekarang</button>
+        <p onclick="tukarForm('box-login')" style="cursor:pointer; font-size:0.9rem; margin-top:15px">Sudah punya akun? Login</p>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>

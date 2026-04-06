@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Projects - TimeFlow</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <strong>TimeFlow</strong>
+        <nav class="nav-links">
+            <a href="index.html">Dashboard</a>
+            <a href="team.html">Team</a>
+            <a href="projects.html">Projects</a>
+            <a href="profil.html">Profil</a>
+        </nav>
+        <div class="controls">
+            <span id="timer-display">Durasi: 00:00:00</span>
+            <button id="btn-timer">Mulai Kerja</button>
+            <button id="btn-reset">Ulang</button>
+        </div>
+    </header>
+   <main style="grid-template-columns: 1fr;">
+    <div class="card">
+        <h3>Kelola Tugas</h3>
+        <div style="display:flex; gap:10px;">
+            <input type="text" id="input-tugas" placeholder="Nama Tugas">
+            <input type="text" id="input-pic" placeholder="PIC Tugas">
+            <button id="btn-simpan-tugas" onclick="simpanTugas()" style="background:#1d3e5e; color:rgb(239, 242, 244); min-width:120px;">Simpan</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <table>
+            <thead>
+                <tr>
+                    <th>TUGAS</th>
+                    <th>PIC</th>
+                    <th>WAKTU SIMPAN</th>
+                    <th>AKSI</th>
+                </tr>
+            </thead>
+            <tbody id="tabel-proyek">
+            </tbody>
+        </table>
+    </div>
+</main>
+    <script src="js/script.js"></script>
+</body>
+</html>
